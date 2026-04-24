@@ -1,0 +1,67 @@
+body {
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 15px;
+}
+header {
+  background: black;
+  color: white;
+  text-align: center;
+  padding: 5px;
+  font-size: 10px;
+}
+section {
+  padding: 10px;
+  background: #f0f0f0;
+  margin: 15px;
+}
+.galeria-horizontal {
+  display: flex;
+  gap: 10px;
+}
+.galeria-horizontal img {
+  height: 200px;
+  width: 200px;
+  object-fit: cover;
+}
+.galeria-verticais {
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+}
+.galeria-verticais img {
+  height: 200px;
+  width: 200px;
+  object-fit: cover;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.grid img {
+  width: 30%;
+  height: 200px;
+  width: 200px;
+}
+form {
+  max-width: 800px;
+}
+input,
+textarea {
+  width: 800px;
+  padding: 13px;
+}
+button {
+  background-color: black;
+  color: white;
+  padding: 6px;
+}
+video {
+  width: 400px;
+  border-radius: 20px;
+}
